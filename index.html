@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trabaja con Nosotros | C4JER0S</title>
+  <link href="https://fonts.googleapis.com" rel="stylesheet" />
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src='https://connect.facebook.net';
+    s=b.getElementsByTagName(e);
+    s.parentNode.insertBefore(t,s)}(window, document,'script');
+    fbq('init', '3179788885541776'); 
+    fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    :root {
+      --wa-green: #25d366;
+      --deep-green: #075e54;
+      --gold: #ffcc00;
+      --danger: #ff4444;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #128c7e, #075e54, #053b34);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .main-container {
+      max-width: 450px;
+      width: 100%;
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 30px;
+      padding: 35px 25px;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+    }
+
+    .urgent-badge {
+      background: var(--gold);
+      color: #000;
+      padding: 6px 15px;
+      border-radius: 50px;
+      font-weight: 800;
+      font-size: 11px;
+      display: inline-block;
+      margin-bottom: 15px;
+      text-transform: uppercase;
+    }
+
+    .cupos-alert {
+      color: var(--danger);
+      font-weight: 800;
+      font-size: 14px;
+      margin-bottom: 10px;
+      animation: blink 1s infinite;
+    }
+
+    @keyframes blink { 
+      0%, 100% { opacity: 1; } 
+      50% { opacity: 0.3; } 
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 800;
+      margin: 0;
+      line-height: 1.1;
+    }
+
+    .highlight { color: var(--wa-green); text-shadow: 0 0 10px rgba(37, 211, 102, 0.5); }
+
+    .feature-list {
+      text-align: left;
+      margin: 25px 0;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.05);
+      margin-bottom: 10px;
+      padding: 12px;
+      border-radius: 15px;
+      border-left: 4px solid var(--wa-green);
+    }
+
+    .feature-icon { margin-right: 12px; font-size: 18px; }
+    .feature-text { font-size: 14px; }
+    .feature-text b { color: var(--wa-green); }
+
+    .cta-button {
+      background: var(--wa-green);
+      color: #fff;
+      padding: 22px;
+      border-radius: 20px;
+      font-weight: 800;
+      font-size: 19px;
+      text-decoration: none;
+      display: block;
+      box-shadow: 0 15px 30px rgba(37, 211, 102, 0.4);
+      animation: mega-bounce 2s infinite;
+      text-transform: uppercase;
+    }
+
+    @keyframes mega-bounce {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.06) translateY(-8px); }
+    }
+
+    .footer-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: #fff;
+      color: #075e54;
+      padding: 15px;
+      font-weight: 800;
+      text-align: center;
+      z-index: 1000;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="main-container">
+    <div class="glass-card">
+      <div class="urgent-badge">⚠️ BÚSQUEDA ACTIVA</div>
+      <div class="cupos-alert">🚨 ¡QUEDAN SOLO 3 VACANTES!</div>
+      
+      <h1>Estamos incorporando <br><span class="highlight">C4JER0S</span></h1>
+
+      <div class="feature-list">
+        <div class="feature-item">
+          <span class="feature-icon">🚀</span>
+          <span class="feature-text"><b>CRECE CON NOSOTROS</b> profesionalmente</span>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">📈</span>
+          <span class="feature-text"><b>MEJORA TU PORCENTAJE</b> por rendimiento</span>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">💎</span>
+          <span class="feature-text">Las mejores condiciones del mercado</span>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">💸</span>
+          <span class="feature-text">Pagos rápidos y garantizados</span>
+        </div>
+      </div>
+
+      <!-- BOTÓN CON TU NÚMERO CONFIGURADO -->
+      <a class="cta-button" 
+         href="https://wa.me."  
+         target="_blank"
+         onclick="fbq('track', 'Contact')">
+        POSTULARME AHORA 📲
+      </a>
+    </div>
+  </div>
+
+  <div class="footer-bar">
+    💵 MEJORÁ TU PORCENTAJE Y TUS INGRESOS HOY
+  </div>
+
+</body>
+</html>
